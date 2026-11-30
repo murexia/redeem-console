@@ -2,9 +2,6 @@
 
 本地 Windows 控制台：查询设备券类型、切换注入的 SN/机型、执行兑换 worker，并在成功后抓取 Google 激活链接。
 
-> **仅供本地研究/学习。** SN 伪装、优惠券自动化可能违反 ASUS/Google 条款及当地法律。
-> 请只在**你本人拥有**的设备上、遵守相关条款的前提下使用；不要公开或分享 SN、CN、账号、激活链接、日志或密钥。
-> 本项目与 ASUS/Google 无任何关联。
 
 ## 用途
 
@@ -91,18 +88,3 @@ python myasus_dashboard.py --port 8765
 - `Member/Token` 可能按账号/接口限流（429）；不要无间隔硬刷，必要时暂停后重试。
 - Probe 依赖 ASUS App 内部接口/密钥，可能随版本失效。
 
-## GitHub 发布风险
-
-- GitHub 不会预先审核仓库，但 ASUS/Google 的投诉、abuse 举报、DMCA/商标/ToS 问题可能导致仓库被 disable，严重时账号有风险。
-- 只在 README 写“用自己设备”**不能改变工具行为**：如果真是自己的设备且 SN 对得上，就不需要注入器。
-- **不要提交** `kv_extract.json`、真实 SN/CN、账号、激活链接、日志、配置。
-- 建议先用 **private repo** 试水；public 前把仓库名/描述做得中性，不要使用 ASUS/Google 商标或 logo，并保留 `DISCLAIMER.md`。
-- 这不是法律建议；发布前请自行评估当地法律与 ASUS/Google 条款。
-
-## 许可
-
-本仓库未附带许可证。发布前请选择适合的许可证（如 MIT/Apache-2.0），并理解许可证不能覆盖第三方服务条款或法律限制。
-
-## 友链
-
-- [LINUX DO](https://linux.do/)：开放的开发者社区，本项目在此发布与交流。
